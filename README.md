@@ -368,4 +368,6 @@ For details, see:
 
 https://github.com/glitter-node/glitter-ckeditor5_comment
 
+- Official Publisher Trust Key: [https://glitter.kr/g7-signing-key](https://glitter.kr/g7-signing-key)
+
 Maintained by Glitter.kr.
