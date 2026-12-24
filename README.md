@@ -213,6 +213,22 @@ Complete browser-level verification under a strict CSP, including all supported 
 
 ## Installation
 
+### G7 Package Signing
+
+Release ZIP packages supporting G7 Package Signing are digitally signed using the Glitter Gim Ed25519 signing key.
+
+For signature verification, register the publisher's public key in Gnuboard7 under Settings > Security > Extension Trust Keys.
+
+- Publisher: Glitter Gim (Glitter.kr)
+- Signer Name: `glitter-gim`
+- Vendor Scope: `glitter`
+- Official Publisher Trust Key: [https://glitter.kr/g7-signing-key](https://glitter.kr/g7-signing-key)
+
+The same registered trust key can be used for other Glitter extensions signed with this key.
+
+For manual installation, download the release ZIP package and its corresponding `.sig.json` signature file. For GitHub installation, Gnuboard7 automatically retrieves the corresponding signature file when supported.
+
+
 ### Requirements
 
 - A compatible Gnuboard7 installation
